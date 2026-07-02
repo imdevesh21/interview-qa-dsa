@@ -8,7 +8,7 @@ public class maxSubarraySum {
 
     int maxEnding =  arr[0];
     int res = arr[0];
-    for(int i=0; i<n; i++){
+    for(int i=1; i<n; i++){
       // either extend the previous subarray or start the new form current element
       maxEnding = Math.max(maxEnding + arr[i], arr[i]);
 
